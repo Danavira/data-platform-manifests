@@ -11,5 +11,5 @@ resources:
 # tag here automatically; edit by hand only to pin or roll back.
 images:
   - name: ghcr.io/danavira/danavira-website
-    newTag: sha-6701cac
+    newTag: sha-c70668c
     newName: ghcr.io/danavira/danavira-website
